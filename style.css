@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Remove gap if .div is used */
+.div {
+    height: 0 !important;
+}
+
+/* MENU DIV */
+.menu {
+    width: 100vw;
+    background: #ff9900;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+}
+/* Links */
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+   
+}
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    background: orange;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size:20px;
+    
+
+    z-index: 999;  
+}
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 15px;       
+    border-radius: 8px;      
+    transition: 0.3s ease;   
+}
+
+.menu a:hover {
+    background: #000000;     
+    color:orange;             
+    box-shadow: 0 0 8px rgba(0,0,0,0.3); 
+}
